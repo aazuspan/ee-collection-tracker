@@ -10,19 +10,19 @@ The table below shows the most recent acquisition `system:time_start` for each t
 
 | Collection ID                             | Last acquisition    | Last update         | Newest asset |
 | ----------------------------------------- | ------------------- | ------------------- | ------------ |
-| **LANDSAT/LC08/C02/T1**                   | 2026-12-10 11:16:26 | 2026-12-22 04:03:42 | 11 days      |
-| **LANDSAT/LC08/C02/T1_TOA**[^derived]     | 2026-12-10 11:16:26 | 2026-12-22 04:03:42 | 11 days      |
-| **LANDSAT/LC08/C02/T1_L2**                | 2026-12-10 09:39:33 | 2026-12-22 04:03:42 | 11 days      |
-| **LANDSAT/LC09/C02/T1**                   | 2026-12-21 07:06:43 | 2026-12-22 04:03:42 | 21 hours     |
-| **LANDSAT/LC09/C02/T1_TOA**[^derived]     | 2026-12-21 07:06:43 | 2026-12-22 04:03:42 | 21 hours     |
-| **LANDSAT/LC09/C02/T1_L2**                | 2026-12-19 23:46:43 | 2026-12-22 04:03:42 | 2 days       |
-| **COPERNICUS/S2**                         | 2026-12-22 01:33:08 | 2026-12-22 04:09:28 | 3 hours      |
-| **COPERNICUS/S2_HARMONIZED**[^derived]    | 2026-12-22 01:33:08 | 2026-12-22 04:09:28 | 3 hours      |
-| **COPERNICUS/S2_SR**                      | 2026-12-22 01:33:08 | 2026-12-22 04:09:28 | 3 hours      |
-| **COPERNICUS/S2_SR_HARMONIZED**[^derived] | 2026-12-22 01:33:08 | 2026-12-22 04:09:28 | 3 hours      |
-| **NASA/HLS/HLSS30/v002_RAW2**             | 2026-12-19 23:34:39 | 2026-12-22 04:14:17 | 2 days       |
-| **NASA/HLS/HLSS30/v002**[^derived]        | 2026-12-19 23:34:39 | 2026-12-22 04:14:17 | 2 days       |
-| **NASA/HLS/HLSL30/v002_RAW2**             | 2026-12-19 23:46:43 | 2026-12-22 04:14:17 | 2 days       |
-| **NASA/HLS/HLSL30/v002**[^derived]        | 2026-12-19 23:46:43 | 2026-12-22 04:14:17 | 2 days       |
+| **LANDSAT/LC08/C02/T1**                   | 2026-12-10 11:16:26 | 2026-12-23 03:30:06 | 12 days      |
+| **LANDSAT/LC08/C02/T1_TOA**[^derived]     | 2026-12-10 11:16:26 | 2026-12-23 03:30:06 | 12 days      |
+| **LANDSAT/LC08/C02/T1_L2**                | 2026-12-10 09:39:33 | 2026-12-23 03:30:06 | 12 days      |
+| **LANDSAT/LC09/C02/T1**                   | 2026-12-22 02:42:33 | 2026-12-23 03:30:06 | a day        |
+| **LANDSAT/LC09/C02/T1_TOA**[^derived]     | 2026-12-22 02:42:33 | 2026-12-23 03:30:06 | a day        |
+| **LANDSAT/LC09/C02/T1_L2**                | 2026-12-19 23:46:43 | 2026-12-23 03:30:06 | 3 days       |
+| **COPERNICUS/S2**                         | 2026-12-23 01:18:18 | 2026-12-23 03:34:30 | 2 hours      |
+| **COPERNICUS/S2_HARMONIZED**[^derived]    | 2026-12-23 01:18:18 | 2026-12-23 03:34:30 | 2 hours      |
+| **COPERNICUS/S2_SR**                      | 2026-12-23 01:18:18 | 2026-12-23 03:34:30 | 2 hours      |
+| **COPERNICUS/S2_SR_HARMONIZED**[^derived] | 2026-12-23 01:18:18 | 2026-12-23 03:34:30 | 2 hours      |
+| **NASA/HLS/HLSS30/v002_RAW2**             | 2026-12-19 23:34:39 | 2026-12-23 03:39:26 | 3 days       |
+| **NASA/HLS/HLSS30/v002**[^derived]        | 2026-12-19 23:34:39 | 2026-12-23 03:39:26 | 3 days       |
+| **NASA/HLS/HLSL30/v002_RAW2**             | 2026-12-19 23:46:43 | 2026-12-23 03:39:26 | 3 days       |
+| **NASA/HLS/HLSL30/v002**[^derived]        | 2026-12-19 23:46:43 | 2026-12-23 03:39:26 | 3 days       |
 
 [^derived]: Earth Engine derives this collection by processing another collection on-the-fly. For efficiency, only the source collection is tracked.
